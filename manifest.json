@@ -1,0 +1,13 @@
+{
+  "name": "Astor Analysis Book",
+  "short_name": "Astor Analysis",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [{
+    "src": "image/astor.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }]
+}

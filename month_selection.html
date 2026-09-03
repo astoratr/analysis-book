@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Month</title>
+  <link rel="stylesheet" href="style/group_selection.css">
+  <link rel="stylesheet" href="style/month_selection.css">
+  <link rel="stylesheet" href="style/footer.css">
+  <link rel="shortcut icon" href="image/astor.png" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <h1>Select Month</h1>
+    <h2>Group Name</h2>
+    <nav class="navigation_btn">
+      <button class="js-add-group" style="background-color:green;">Add Month</button>
+      <a href="group_selection.html">
+        <button style="background-color: darkred">Exit</button>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="groups" style="border: none; box-shadow: none;">
+      <h2>Previous Months</h2>
+      <p class="error"></p>
+      <button class="folderBtn">Open folder</button>
+    </div>
+    
+    <div class="group_container container">
+      
+    </div>
+
+    <div class="js-add-input" hidden>
+      <input type="text" placeholder="Month Name" class="new_group_input js-new-monthName">
+      <button class="js-create-month">Create Month</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy 2026 Astor Multi-Tech <br> Alright Reserved </p>
+  </footer>
+
+  <script src="script/month_selection.js" type="module"></script>
+</body>
+</html>

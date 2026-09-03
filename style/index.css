@@ -1,0 +1,84 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  height: 100vh;
+  background-color: rgb(235, 228, 228);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+  font-size: 3.2rem;
+  text-align: center;
+  line-height: 80px;
+  letter-spacing: 13px;
+}
+
+h2{
+  color: rgb(173, 148, 5);
+  font-size: 2.2rem;
+  font-weight: bold;
+  text-align: center;
+  position: fixed;
+  right: 90px;
+  bottom: 90px;
+  line-height: 50px;
+  letter-spacing: 8px;
+}
+
+button{
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 1.3rem;
+  background-color: rgb(69, 69, 236);
+  cursor: pointer;
+  color: rgb(235, 200, 6);
+  margin-top: 35px;
+  transition: all 0.15s ease-in-out;
+}
+
+button:hover{
+  opacity: 0.6;
+}
+
+@media(max-width: 769px){
+  h1{
+    font-size: 2.5rem;
+    letter-spacing: 10px;
+    line-height: 50px;
+  }
+
+  h2{
+    font-size: 1.5rem;
+    line-height: 30px;
+  }
+
+  button{
+    font-size: 1rem;
+  }
+}
+
+@media(max-width: 475px){
+  h1{
+    font-size: 2rem;
+    letter-spacing: 8px;
+    line-height: 50px;
+  }
+
+  h2{
+    font-size: 1.6rem;
+    right: 30px;
+  }
+
+  button{
+    font-size: 1.1rem;
+  }
+}

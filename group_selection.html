@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Group</title>
+  <link rel="stylesheet" href="style/group_selection.css">
+  <link rel="stylesheet" href="style/footer.css">
+  <link rel="shortcut icon" href="image/astor.png" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <h1>Select Group</h1>
+    <nav class="navigation_btn">
+      <button class="js-add-group" style="background-color: green;">Add Group</button>
+      <button class="js-select-group" style="background-color: rgb(187, 7, 7);">Select group</button>
+      <button style="background-color: green;" hidden class="js-unselect vis">Unselect</button>
+      <button style="background-color: rgb(187, 7, 7);" hidden class="js-delete vis">Delete</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="group_container container"></div>
+    
+    <div class="js-add-input" hidden>
+      <input type="text" placeholder="Group Name" class="new_group_input js-new-groupName">
+      <button class="js-create-group">Create group</button>
+    </div>
+    <div class="gettingStart">
+      <p>Just Getting Started</p>
+      <p>Click the <b>Add new group</b> button to add up a new group.</p>
+      <p>And on the other hand, click <b>Select group</b> to either <b>Delete</b> or <b>Unselect</b> groups</p>
+    </div>
+  </main>
+  <a href="index.html" class="close-analysis">X</a>
+
+  <footer>
+    <p>&copy 2026 Astor Multi-Tech <br> Alright Reserved </p>
+  </footer>
+
+  <script src="script/group_selection.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+footer{
+  background-color: white;
+  z-index: 50;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding-top: 8px;
+}
+
+footer p{
+  line-height: 1.2rem;
+  letter-spacing: 0.25rem;
+  opacity: 0.5;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+@media(max-width: 475px){
+  footer p{
+    font-size: 0.8rem;
+  }
+}
